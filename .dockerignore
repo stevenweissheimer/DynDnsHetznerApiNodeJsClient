@@ -1,0 +1,16 @@
+.git
+.gitignore
+node_modules
+npm-debug.log
+.env
+.env.local
+.env.*.local
+README.md
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+coverage
+.nyc_output
